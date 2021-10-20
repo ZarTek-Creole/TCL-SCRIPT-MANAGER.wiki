@@ -1,3 +1,3 @@
 Welcome to the TCL-SCRIPT-MANAGER wiki!
 
-[TSM.cfg](TSM.cfg)
+[Le fichier configuration TSM.cfg](TSM.cfg)
